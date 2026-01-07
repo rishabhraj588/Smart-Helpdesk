@@ -1,0 +1,8 @@
+llm:
+  model_name: "distilbert-base-uncased"
+
+vector_db:
+  dimension: 384
+
+logging:
+  level: INFO

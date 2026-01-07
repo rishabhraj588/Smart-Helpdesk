@@ -1,0 +1,19 @@
+.ios-card {
+    position: relative;
+    cursor: pointer;
+}
+
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.minimize {
+    font-size: 20px;
+    opacity: 0.6;
+}
+
+.minimize:hover {
+    opacity: 1;
+}

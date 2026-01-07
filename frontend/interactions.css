@@ -1,0 +1,20 @@
+/* Tap bounce */
+button:active {
+    transform: scale(0.96);
+}
+
+/* Parallax depth */
+.ios-card:hover {
+    transform: perspective(1000px) rotateX(4deg) rotateY(-4deg);
+}
+
+/* Minimize simulation */
+.collapsible:active {
+    max-height: 40px;
+    opacity: 0.6;
+}
+
+/* Glow focus */
+input:focus {
+    box-shadow: 0 0 0 4px rgba(10,132,255,0.4);
+}
