@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-warm-beige text-dark-brown;
+    font-family: 'Inter', sans-serif;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-soft-tan text-white px-4 py-2 rounded-lg hover:bg-opacity-90 transition-all duration-300 font-medium;
+  }
+  
+  .btn-secondary {
+    @apply bg-light-cream text-dark-brown px-4 py-2 rounded-lg hover:bg-opacity-80 transition-all duration-300 font-medium border border-[#E8E4DE];
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-sm border border-[#E8E4DE];
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg bg-white text-dark-brown placeholder-muted-gray-brown border border-[#E8E4DE] resize-none focus:outline-none focus:ring-2 focus:ring-soft-tan focus:border-transparent transition-all;
+  }
+  
+  .status-badge {
+    @apply px-2 py-1 rounded-full text-xs font-medium;
+  }
+}
+
+/* Custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #B89B72;
+  border-radius: 10px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #A08966;
+}
+
+/* Animation keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.5s ease-out;
+}

@@ -1,0 +1,50 @@
+┌─────────────┐
+               │  User Query │
+               └─────┬──────┘
+                     ↓
+        ┌───────────────────────────┐
+        │ Query Understanding Module│
+        │        (LLM)             │
+        └─────────┬────────────────┘
+                  ↓
+        ┌───────────────────────────┐
+        │ Issue Classification      │
+        │ (LLM + Rule-Based Logic) │
+        └─────────┬────────────────┘
+                  ↓
+        ┌───────────────────────────┐
+        │ Decision & Routing Module │
+        │     (LangGraph)           │
+        └─────────┬────────────────┘
+                  ↓
+ ┌───────────────┬───────────────┐
+ │               │               │
+ │ Knowledge Base│ Troubleshooting│
+ │  Retrieval    │    Tool        │
+ │  (FAISS/DB)  │  (DecisionTree)│
+ └───────────────┴───────────────┘
+                  ↓
+        ┌───────────────────────────┐
+        │ Response & Fix Suggestion │
+        │          (LLM)           │
+        └─────────┬────────────────┘
+                  ↓
+        ┌───────────────────────────┐
+        │ Resolution Verification   │
+        │  (User Feedback / LLM)   │
+        └─────────┬────────────────┘
+                  ↓
+        ┌─────────┴─────────┐
+        │ Issue Resolved?   │
+        └───────┬───────────┘
+          Yes   │   No
+          ↓     ↓
+ ┌─────────────┐  ┌───────────────────┐
+ │ Close Issue │  │ Ticket & Escalation│
+ │             │  │ (Ticket Tool / UI)│
+ └─────────────┘  └───────────────────┘
+                  ↓
+        ┌───────────────────────────┐
+        │ Memory Update & Learning  │
+        │    (FAISS/ChromaDB)      │
+        └───────────────────────────┘
